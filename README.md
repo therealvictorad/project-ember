@@ -33,7 +33,7 @@ Project Ember is a Flutter-based food ordering app, designed as a KFC-style food
 ## ⚙️ Setup
 1. Clone the repository  
    ```bash
-     git clone https://github.com/yourusername/project-ember.git
+     git clone https://github.com/therealvictorad/project-ember.git
 
 2. Navigate to the project directory
 ```bash

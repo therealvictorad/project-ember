@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410360399705",
+    "project_id": "project-ember-2b53f",
+    "storage_bucket": "project-ember-2b53f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410360399705:android:643ef42f3e175f71156e48",
+        "android_client_info": {
+          "package_name": "com.example.projectember"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABxYpPpGbuwF9wNkLg8TiANs8Fpw0lgic"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
